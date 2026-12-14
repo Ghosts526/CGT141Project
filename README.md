@@ -88,7 +88,7 @@
 <p>Operation Breakout is a browser-based game that runs on a server.</p>
 
 **Requirements**
-<p>If you are running this game locally, you'll need to have Python 3 already installed on your system. You then can fun the run_server.bat file, so that your system can create a local server for the game to run on.</p>
+<p>If you are running this game locally, you'll need to have Python 3 already installed on your system. You then can run the run_server.bat file, so that your system can create a local server for the game to run on.</p>
 
 <p>If you are running this game on a website from a server, then no additional requirements are needed only that the server has to be up and running.</p>
 
